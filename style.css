@@ -61,6 +61,7 @@ section {
 .summary h2 { font-size: clamp(22px, 1.84vw, 31px); font-weight: 500; letter-spacing: -.035em; line-height: 1.14; text-wrap: balance }
 .label { color: var(--muted); margin-top: 6px }
 .description { font-size: clamp(14px, 1.08vw, 17px); line-height: 1.5; margin-top: 16px; max-width: 39ch; text-wrap: pretty; color: var(--copy) }
+.role { display: block; margin-top: 12px; color: var(--ink) }
 .views { grid-area: views; display: flex; flex-direction: column; gap: var(--gap); align-self: start }
 .drawings { grid-area: drawings }
 .drawings h3 { font-weight: 400; color: var(--muted); font-size: 13px; margin: 0 0 9px }

@@ -109,6 +109,12 @@ function renderProjects() {
     section.querySelector('h2').textContent = item.title[language];
     section.querySelector('.label').textContent = item.label[language];
     section.querySelector('.description').textContent = item.description[language];
+    if (item.role) {
+      const role = document.createElement('span');
+      role.className = 'role';
+      role.textContent = item.role[language];
+      section.querySelector('.description').append(role);
+    }
     const views = section.querySelector('.views');
     const details = section.querySelector('.drawings');
     if (compact.matches) {

@@ -2,29 +2,38 @@ const gallery = {
   "projects": {
     "pond": {
       "title": ["Dom nad stawem", "House by the pond"],
-      "label": ["Praktyki w Monochrom Architects", "Internship at Monochrom Architects"],
+      "label": ["Katowice · Praktyki w Monochrom Architects", "Katowice · Internship at Monochrom Architects"],
       "description": ["Ceglana elewacja zaokrągla się na narożnikach domu. Zadaszony taras łączy salon z ogrodem, który opada w stronę stawu.", "The brick façade curves around the corners of the house. A covered terrace connects the living room to a garden that slopes down to the pond."],
       "rows": [["pond-front", "pond-water"], ["pond-terrace", "pond-garden"]],
       "drawings": ["pond-elevation", "pond-west", "pond-section"]
     },
     "terrace": {
       "title": ["Dom z narożnym tarasem", "House with a corner terrace"],
-      "label": ["Praktyki w Monochrom Architects", "Internship at Monochrom Architects"],
+      "label": ["Świerklany · Praktyki w Monochrom Architects", "Świerklany · Internship at Monochrom Architects"],
       "description": ["Od strony ogrodu ciemna rama obejmuje taras i balkon. Przy wejściu jasna okładzina podkreśla łuk ściany.", "A dark frame wraps around the terrace and balcony on the garden side. At the entrance, pale cladding follows the curve of the wall."],
       "rows": [["terrace-front", "terrace-door"]],
       "drawings": ["terrace-elevation", "terrace-section", "terrace-plan"]
     },
-    "plaza": {
-      "title": ["Zabudowa z dziedzińcem", "Courtyard buildings"],
+    "snake": {
+      "title": ["Dom Wąż", "Dom Wąż (Snake House)"],
       "label": ["Praktyki w Monochrom Architects", "Internship at Monochrom Architects"],
-      "description": ["Rdzawy pas elewacji łączy wizualnie budynki o różnej wysokości. Przy wejściu szeroki dach wspiera się na słupie, który rozgałęzia się jak sąsiednie drzewo.", "A rust-coloured band runs across buildings of different heights. At the entrance, a column branches out like the nearby tree to support a broad canopy."],
-      "rows": [["plaza-front", "plaza-side"], ["plaza-entrance", "plaza-detail"]]
+      "description": ["Łuk elewacji prowadzi od wejścia do zadaszonego tarasu. Przez szerokie przeszklenia jadalni widać ogród i pola za domem.", "The curved façade leads from the entrance to a sheltered terrace. Wide dining room windows frame the garden and the fields beyond."],
+      "rows": [["snake-garden", "snake-aerial"], ["snake-entry", "snake-dining"]],
+      "role": ["Jako asystentka projektantów odpowiadałam za przygotowanie wizualizacji.", "As a design assistant, I produced the visualizations for the studio’s design."]
+    },
+    "plaza": {
+      "title": ["Hotel w Rudzie Śląskiej", "Hotel in Ruda Śląska"],
+      "label": ["Praktyki w Monochrom Architects", "Internship at Monochrom Architects"],
+      "description": ["Rdzawy pas elewacji łączy oba skrzydła hotelu. Rozgałęziony słup podtrzymuje zadaszenie wejścia od strony dziedzińca.", "A rust-coloured band connects the two hotel wings. A branching column supports the entrance canopy facing the courtyard."],
+      "rows": [["plaza-front", "plaza-side"], ["plaza-entrance", "plaza-detail"]],
+      "role": ["Jako asystentka projektantów odpowiadałam za przygotowanie wizualizacji.", "As a design assistant, I produced the visualizations for the studio’s design."]
     },
     "fence": {
       "title": ["Ogrodzenie i wjazd", "Boundary and entrance"],
-      "label": ["Praktyki w Monochrom Architects", "Internship at Monochrom Architects"],
+      "label": ["Gierałtowice · Praktyki w Monochrom Architects", "Gierałtowice · Internship at Monochrom Architects"],
       "description": ["Pełne przęsła przy bramie osłaniają podjazd. Za narożnikiem zastępują je wąskie pionowe elementy, przez które widać zieleń ogrodu.", "Solid panels beside the gate screen the driveway. Around the corner, slender vertical slats allow glimpses of the garden."],
-      "rows": [["fence-entry", "fence-slats"]]
+      "rows": [["fence-entry", "fence-slats"]],
+      "drawings": ["fence-sections", "fence-gates"]
     },
     "house": {
       "title": ["Dom jednorodzinny", "Single-family house"],
@@ -116,6 +125,12 @@ const gallery = {
     "counter": [27, [4.8, 16, 98.5, 79.8], "Lada i regały ekspozycyjne", "Counter and display shelves"],
     "tower": [28, [3.5, 1.4, 49.5, 98.2], "Model wieży radiowej", "Radio tower model"],
     "truss": [28, [50.7, 1.4, 99, 38.6], "Kratownica wieży od dołu", "Tower lattice from below"],
-    "frame": [28, [50.7, 40.3, 99, 90], "Konstrukcja wieży z góry", "Tower structure from above"]
+    "frame": [28, [50.7, 40.3, 99, 90], "Konstrukcja wieży z góry", "Tower structure from above"],
+    "fence-sections": [null, null, "Przekroje i widoki ogrodzenia", "Fence sections and elevations"],
+    "fence-gates": [null, null, "Trzy warianty bramy i furtki", "Three driveway and pedestrian gate options"],
+    "snake-garden": [null, null, "Taras i zaokrąglona elewacja od strony ogrodu", "Terrace and curved façade from the garden"],
+    "snake-aerial": [null, null, "Bryła domu z lotu ptaka", "Aerial view of the house"],
+    "snake-entry": [null, null, "Wejście od strony podjazdu", "Entrance from the driveway"],
+    "snake-dining": [null, null, "Widok z jadalni na taras", "View from the dining room towards the terrace"]
   }
 };
