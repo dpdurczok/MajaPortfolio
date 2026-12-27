@@ -3,14 +3,14 @@ const gallery = {
     "pond": {
       "title": ["Dom nad stawem", "House by the pond"],
       "label": ["Katowice · Praktyki w Monochrom Architects", "Katowice · Internship at Monochrom Architects"],
-      "description": ["Ceglana elewacja zaokrągla się na narożnikach domu. Zadaszony taras łączy salon z ogrodem, który opada w stronę stawu.", "The brick façade curves around the corners of the house. A covered terrace connects the living room to a garden that slopes down to the pond."],
+      "description": ["Punktem wyjścia do przebudowy był dom z użytkowym poddaszem. Zaokrąglone narożniki ceglanej bryły nawiązują do miękkiej linii brzegu stawu. Od tarasu do lustra wody prowadzi łagodny spadek terenu.", "The original house had living space in the attic. The redesign gives the brick façade rounded corners that echo the curve of the shoreline. From the terrace, the garden slopes gently towards the pond."],
       "rows": [["pond-front", "pond-water"], ["pond-terrace", "pond-garden"]],
       "drawings": ["pond-elevation", "pond-west", "pond-section"]
     },
     "terrace": {
       "title": ["Dom z narożnym tarasem", "House with a corner terrace"],
       "label": ["Świerklany · Praktyki w Monochrom Architects", "Świerklany · Internship at Monochrom Architects"],
-      "description": ["Od strony ogrodu ciemna rama obejmuje taras i balkon. Przy wejściu jasna okładzina podkreśla łuk ściany.", "A dark frame wraps around the terrace and balcony on the garden side. At the entrance, pale cladding follows the curve of the wall."],
+      "description": ["Przebudowa domu jednorodzinnego porządkuje układ wnętrz i nadaje bryle współczesny charakter. Dwa mieszkania, po jednym na każdej kondygnacji, mają osobne wejścia. W projekcie znalazły się też ogród zimowy i studio.", "The refurbishment reorganises the interior and gives the house a contemporary profile. Each of the two flats occupies its own floor and has a separate entrance. The design also includes a winter garden and a studio."],
       "rows": [["terrace-front", "terrace-door"]],
       "drawings": ["terrace-elevation", "terrace-section", "terrace-plan"]
     },
@@ -22,16 +22,16 @@ const gallery = {
       "role": ["Jako asystentka projektantów odpowiadałam za przygotowanie wizualizacji.", "As a design assistant, I produced the visualizations for the studio’s design."]
     },
     "plaza": {
-      "title": ["Hotel w Rudzie Śląskiej", "Hotel in Ruda Śląska"],
-      "label": ["Praktyki w Monochrom Architects", "Internship at Monochrom Architects"],
-      "description": ["Rdzawy pas elewacji łączy oba skrzydła hotelu. Rozgałęziony słup podtrzymuje zadaszenie wejścia od strony dziedzińca.", "A rust-coloured band connects the two hotel wings. A branching column supports the entrance canopy facing the courtyard."],
+      "title": ["Hotel", "Hotel"],
+      "label": ["Ruda Śląska · Praktyki w Monochrom Architects", "Ruda Śląska · Internship at Monochrom Architects"],
+      "description": ["Drugi etap budowy hotelu rozwija pierwotną koncepcję innej pracowni. Nowa część dopełnia istniejącą zabudowę, nawiązując do skali i kolorystyki pierwszego etapu.", "The second phase of the hotel builds on the original concept by another architecture studio. The extension complements the existing buildings by carrying through the scale and colour palette of the first phase."],
       "rows": [["plaza-front", "plaza-side"], ["plaza-entrance", "plaza-detail"]],
       "role": ["Jako asystentka projektantów odpowiadałam za przygotowanie wizualizacji.", "As a design assistant, I produced the visualizations for the studio’s design."]
     },
     "fence": {
       "title": ["Ogrodzenie i wjazd", "Boundary and entrance"],
       "label": ["Gierałtowice · Praktyki w Monochrom Architects", "Gierałtowice · Internship at Monochrom Architects"],
-      "description": ["Pełne przęsła przy bramie osłaniają podjazd. Za narożnikiem zastępują je wąskie pionowe elementy, przez które widać zieleń ogrodu.", "Solid panels beside the gate screen the driveway. Around the corner, slender vertical slats allow glimpses of the garden."],
+      "description": ["Front dużej działki wyznaczają ażurowe panele CreaZen firmy Betafence. Wzdłuż bocznej granicy gabiony przeplatają się z przęsłami o przekroju L, które łączą funkcję donicy i bariery. Wjazd zamyka brama ze stali kortenowskiej.", "Open CreaZen panels by Betafence run along the front of the large plot. Along the side boundary, gabions alternate with L-shaped sections that serve as both planters and barriers. A Corten steel gate marks the entrance."],
       "rows": [["fence-entry", "fence-slats"]],
       "drawings": ["fence-sections", "fence-gates"]
     },
